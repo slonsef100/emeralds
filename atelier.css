@@ -69,6 +69,7 @@ video.broken { display: none }
 .bar { display: flex; gap: 3px; margin-top: auto }
 .bar i { flex: 1; height: 3px; background: #cdd4c9 }
 .bar i.on { background: #326750 }
+.bar i.half { background: linear-gradient(90deg, #326750 50%, #cdd4c9 50%) }
 .pos dl > div { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; padding: 5px 0; border-bottom: 1px solid var(--line) }
 .offer { margin-top: 24px; display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: end }
 .why p { display: grid }
