@@ -9,89 +9,309 @@
 <title>Замбийские изумруды для серёг</title>
 <meta property="og:title" content="Замбийские изумруды для серёг">
 <meta property="og:description" content="Три пары изумрудов огранки «груша»: видео, размеры и цены.">
-<link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="atelier.css">
+<style>@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(media/fonts/GolosText-cyrillic-0.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(media/fonts/GolosText-latin-1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(media/fonts/GolosText-cyrillic-0.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(media/fonts/GolosText-latin-1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(media/fonts/GolosText-cyrillic-0.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Golos Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(media/fonts/GolosText-latin-1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Prata';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(media/fonts/Prata-cyrillic-2.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Prata';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(media/fonts/Prata-latin-3.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Ювелирная витрина: тёмные «бархатные» полосы в начале и в конце, светлая лавандовая витрина с карточками камней посередине */
+:root {
+  --bg: #f4f7f3; --surface: #ffffff; --ink: #14201a; --muted: #56655c; --soft-ink: #33423a;
+  --line: #dde7df; --accent: #0c6b4c; --accent-soft: #e3f2ea;
+  --night: #0d1f18; --night-2: #142a21; --night-line: #274637; --night-ink: #eef7f1; --night-muted: #a5c2b2; --night-accent: #7fdcae;
+  --sale: #c8323c; --sale-soft: #fdecee; --sale-ink: #8f1d27; --struck: #8a85a0;
+  --display: "Prata", Georgia, "Times New Roman", serif;
+  --body: "Golos Text", "Segoe UI", system-ui, sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 16px/1.6 var(--body); }
+.band { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.in { max-width: 1120px; margin: 0 auto }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; text-wrap: balance }
+p { margin: 0 }
+.eyebrow { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); font-weight: 600 }
+figure { margin: 0; display: flex; flex-direction: column; gap: 8px; min-width: 0 }
+figcaption { font-size: 13px; color: var(--muted) }
+.photo { aspect-ratio: 4 / 5; max-width: 100%; border-radius: 18px; overflow: hidden; background: var(--night-2) }
+.photo img { width: 100%; height: 100%; object-fit: cover; display: block }
+a:focus-visible, video:focus-visible { outline: 3px solid var(--night-accent); outline-offset: 3px }
+
+.hero { background: var(--night); color: var(--night-ink); padding-block: 64px 72px }
+.hero .in { display: flex; flex-wrap: wrap; gap: 48px; align-items: center }
+.hero-text { flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 20px }
+.hero .eyebrow { color: var(--night-accent) }
+.hero h1 { font-size: clamp(44px, 9vw, 64px); line-height: 1.05 }
+.hero .lead { font-size: 19px; line-height: 1.55; max-width: 58ch; color: #d3e6da }
+.facts { display: flex; flex-wrap: wrap; gap: 12px 32px; padding-top: 14px; border-top: 1px solid var(--night-line) }
+.facts div { display: flex; flex-direction: column }
+.facts b { font: 400 28px/1.3 var(--display) }
+.facts span { font-size: 14px; color: var(--night-muted) }
+.btn-light { align-self: flex-start; min-height: 48px; padding: 0 22px; display: inline-flex; align-items: center; border-radius: 12px; background: #fff; color: var(--night); text-decoration: none; font-weight: 600 }
+.hero figure { flex: 1 1 340px; max-width: 460px }
+.hero figcaption { color: #94b3a2 }
+
+.split { padding-block: 72px 16px }
+.split .in { display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start }
+.split .text { flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 18px }
+.split figure { flex: 1 1 340px }
+.split h2 { font-size: clamp(30px, 5vw, 38px); line-height: 1.2 }
+.split p { max-width: 62ch; font-size: 17px; color: var(--soft-ink) }
+.quote { margin: 8px 0 0; padding: 18px 22px; border-radius: 14px; background: var(--accent-soft); display: flex; flex-direction: column; gap: 6px }
+.quote b { font: 400 24px/1.25 var(--display); color: #0a4a35 }
+.quote span { font-size: 15px; color: var(--soft-ink) }
+.reasons { display: flex; flex-direction: column; gap: 18px }
+.reasons div { display: flex; flex-direction: column; gap: 4px; padding-top: 14px; border-top: 2px solid var(--accent) }
+.reasons b { font: 400 21px/1.3 var(--display) }
+.reasons span { color: var(--soft-ink); max-width: 60ch }
+.tip { padding: 16px 20px; border-radius: 14px; border: 1px solid #cfe2d6; background: var(--surface); display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: var(--soft-ink) }
+.tip b { color: var(--accent); font-weight: 600 }
+.split strong, .quote strong, .reasons strong, .tip strong { font-weight: 600; color: var(--ink) }
+.hero strong { font-weight: 600; color: #ffffff }
+.hl { font-style: normal; font-weight: 500; color: var(--accent) }
+.hero .hl { color: var(--night-accent) }
+
+.stones-head { padding-block: 72px 16px }
+.stones-head .in { display: flex; flex-direction: column; gap: 16px; padding-top: 48px; border-top: 1px solid #d8e5dc }
+.stones-head h2 { font-size: clamp(36px, 7vw, 48px); line-height: 1.1 }
+.stones-head p { max-width: 62ch; color: var(--soft-ink) }
+.sale { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 14px 18px; border-radius: 14px; background: var(--sale-soft); color: var(--sale-ink); font-weight: 600 }
+.tag { background: var(--sale); color: #fff; font-weight: 600; border-radius: 8px; padding: 4px 10px }
+.jump { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding-top: 4px }
+.jump span { font-size: 14px; color: var(--muted) }
+.jump a { min-width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; border: 1px solid #bcd6c6; background: var(--surface); color: var(--ink); text-decoration: none; font-weight: 600 }
+.jump a:hover { border-color: var(--accent); color: var(--accent) }
+
+.grid-band { padding-block: 16px 24px }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 28px; align-items: start }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; scroll-margin-top: 16px }
+.media { position: relative; aspect-ratio: 3 / 4; max-width: 100%; background: #0b1410 }
+.media video, .media .still { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block }
+.media video.broken { display: none }
+.num, .off { position: absolute; top: 14px; font-weight: 600; font-size: 15px; pointer-events: none }
+.num { left: 14px; background: #fff; color: var(--ink); border-radius: 999px; padding: 6px 12px }
+.off { right: 14px; background: var(--sale); color: #fff; border-radius: 8px; padding: 6px 10px }
+.body { padding: 20px 22px 22px; display: flex; flex-direction: column; gap: 14px }
+.body h3 { font-size: 26px; line-height: 1.2 }
+.desc { color: #3f4d45; font-size: 15px }
+.pos { display: flex; flex-direction: column; gap: 8px; padding-top: 12px; border-top: 1px solid #e6efe8 }
+.pos > b { font-size: 15px; font-weight: 600 }
+dl { margin: 0; display: flex; flex-direction: column; gap: 6px; font-variant-numeric: tabular-nums; font-size: 15px }
+dl div { display: flex; justify-content: space-between; gap: 12px }
+dt { color: var(--muted) } dd { margin: 0; text-align: right }
+.sub { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-variant-numeric: tabular-nums }
+.sub > span { color: var(--muted); font-size: 15px }
+.sub s { color: var(--struck); font-size: 15px; margin-right: 10px }
+.sub strong { font-size: 18px; font-weight: 600 }
+.sub .rub { display: block; text-align: right; color: var(--soft-ink); font-size: 15px; font-weight: 500; margin-top: 2px }
+.pricebox { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 14px; background: #eef6f1; font-variant-numeric: tabular-nums }
+.pricebox > span:first-child { color: var(--muted); font-size: 14px }
+.pricebox div { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 12px }
+.pricebox strong { font-size: 30px; line-height: 1.1; font-weight: 600 }
+.pricebox s { color: var(--struck); font-size: 17px }
+.until { color: var(--sale); font-size: 14px; font-weight: 600 }
+.pricebox .rub { font-size: 21px; font-weight: 600; color: var(--soft-ink) }
+.pricebox .fn { color: var(--muted); font-size: 13px; line-height: 1.4 }
+.ask { min-height: 48px; display: flex; align-items: center; justify-content: center; border-radius: 12px; background: var(--accent-soft); color: #0a4a35; font-weight: 600; text-align: center; padding: 8px 12px }
+
+.order { padding-block: 56px 40px }
+.panel { background: var(--night); color: var(--night-ink); border-radius: 22px; padding: 44px max(20px, 4%); display: flex; flex-direction: column; gap: 28px }
+.panel .eyebrow { color: var(--night-accent) }
+.panel h2 { font-size: clamp(26px, 5vw, 32px); line-height: 1.2 }
+.stages { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px }
+.stages li { background: var(--night-2); border: 1px solid var(--night-line); border-radius: 18px; padding: 28px 16px 24px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center }
+.stages small { font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--night-accent); font-weight: 600 }
+.stages b { font: 400 22px/1.25 var(--display); color: #fff }
+.manager { display: flex; flex-direction: column; gap: 6px; border-top: 1px solid var(--night-line); padding-top: 24px }
+.manager b { font: 400 clamp(22px, 4vw, 28px)/1.3 var(--display); color: #fff }
+.manager span { font-size: 14px; color: var(--night-muted) }
+footer { padding-block: 8px 48px }
+footer p { font-size: 12px; line-height: 1.5; color: #647268 }
+footer a { color: inherit }
+@media (max-width: 420px) { .stages { grid-template-columns: 1fr 1fr } .stages li { padding: 22px 10px 18px } .stages svg { width: 60px; height: 60px } .stages b { font-size: 19px } }
+
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100% }
+html, body { margin: 0 }
+img { max-width: 100% }
+
+/* Эскиз первым: и на телефоне, и на широком экране */
+.hero { padding-block: 28px 56px }
+.hero .in { align-items: center; gap: 28px 48px }
+.hero figure { flex: 1 1 420px; max-width: 640px }
+.hero .photo { aspect-ratio: auto; background: #fff }
+.hero .photo img { height: auto }
+.hero .photo.ph { aspect-ratio: 3 / 2; background: none; border: 2px dashed var(--night-line); display: flex; align-items: center; justify-content: center; text-align: center; padding: 24px; color: var(--night-muted); font-size: 15px }
+.hero h1 { font-size: clamp(38px, 9vw, 64px) }
+.hero .lead { font-size: clamp(17px, 4.4vw, 19px) }
+.facts b { font-size: clamp(22px, 5.6vw, 28px); white-space: nowrap }
+
+/* Сводка: четыре плитки с фотографиями, на телефоне 2 × 2 */
+.brief { padding-block: 48px 8px }
+.brief .in { display: flex; flex-direction: column; gap: 20px }
+.brief h2 { font-size: clamp(28px, 5vw, 38px); line-height: 1.2 }
+.tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px }
+.tile { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column }
+.tph { background: var(--night-2); display: flex }
+.tph img { display: block; width: 100%; height: auto }
+.tph.duo > div { position: relative; flex: 1 1 0; min-width: 0 }
+.tph.duo > div + div { border-left: 2px solid #fff }
+.tph.duo span { position: absolute; left: 6px; bottom: 6px; background: rgba(255, 255, 255, .94); color: var(--ink); border-radius: 999px; padding: 2px 9px; font-size: 12px; font-weight: 600 }
+.tb { padding: 12px 14px 16px; display: flex; flex-direction: column; gap: 6px }
+.tile .big { font: 400 clamp(22px, 5.6vw, 38px)/1.1 var(--display); color: var(--accent); white-space: nowrap }
+.tile .big.sm { font-size: clamp(18px, 4.6vw, 28px); white-space: normal }
+.tile p { font-size: 14px; line-height: 1.45; color: var(--soft-ink) }
+.tile p b { font-weight: 600; color: var(--ink) }
+@media (min-width: 860px) {
+  .tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px }
+  .tb { padding: 16px 20px 22px; gap: 8px }
+  .tile p { font-size: 15px }
+}
+
+/* Три пары: карандашный рисунок в одном масштабе с размерными линиями */
+.stones-head { padding-block: 48px 16px }
+.stones-head .in { padding-top: 40px }
+.cmp { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px }
+.cmpc { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 10px 16px 14px; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 6px; min-width: 0 }
+.cmpc:hover { border-color: var(--accent) }
+.cmpc svg { width: 100%; max-width: 330px; height: auto; display: block; margin: 0 auto }
+.cmpc svg text { font-family: var(--display); font-size: 13px; fill: #4c5650 }
+.cmpc svg .dim { stroke: #7b857f; stroke-width: 1; fill: none }
+.cmpc svg .ah { fill: #7b857f }
+.crow { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap }
+.crow b { font: 400 22px/1.2 var(--display) }
+.crow strong { font-size: 19px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap }
+.cmpc small { font-size: 14px; line-height: 1.4; color: var(--muted) }
+.cmpc .go { font-size: 14px; font-weight: 600; color: var(--accent) }
+.cmp-note { font-size: 13px; color: var(--muted) }
+@media (min-width: 760px) { .cmp { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px } }
+
+/* Карточки с видео */
+.card { scroll-margin-top: 12px }
+.pane { position: absolute; top: 0; left: 0; width: 100%; height: 100% }
+.media video, .media .still { top: 0; left: 0 }
+.tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 14px 16px 0 }
+.tabs button { -webkit-appearance: none; appearance: none; border: 0; background: none; padding: 0; margin: 0; cursor: pointer; display: flex; flex-direction: column; gap: 5px; font: inherit; font-size: 13px; color: var(--muted); text-align: center; min-width: 0; -webkit-tap-highlight-color: transparent }
+.tabs img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 10px; display: block; outline: 2px solid transparent; outline-offset: 2px }
+.tabs button[aria-pressed="true"] { color: var(--ink); font-weight: 600 }
+.tabs button[aria-pressed="true"] img { outline-color: var(--accent) }
+.tabs button:focus-visible img { outline-color: var(--night-accent) }
+.meters { display: flex; flex-direction: column; gap: 12px; padding-top: 12px; border-top: 1px solid #e6efe8 }
+.meter { display: grid; grid-template-columns: auto 1fr; gap: 6px 10px; align-items: baseline; font-size: 14px }
+.meter span { color: var(--muted) } .meter em { font-style: normal; font-weight: 600; text-align: right }
+.bar { grid-column: 1 / -1; display: flex; gap: 4px }
+.bar i { flex: 1; height: 8px; border-radius: 4px; background: #e1ebe4 }
+.bar i.on { background: var(--accent) }
+.bar i.half { background: linear-gradient(90deg, var(--accent) 50%, #e1ebe4 50%) }
+.pricebox strong { white-space: nowrap }
+
+/* За что выбирают пару: тёмная полоса со значком, слита с блоком цены */
+.offer { border-radius: 14px; overflow: hidden }
+.offer .pricebox { border-radius: 0 }
+.why { display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 14px; align-items: center; padding: 16px; background: var(--night); color: var(--night-ink) }
+.why svg { width: 50px; height: 50px; display: block }
+.why small { display: block; font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--night-accent) }
+.why b { display: block; font: 400 clamp(21px, 5.6vw, 25px)/1.2 var(--display); color: #fff; margin: 3px 0 5px }
+.why span { display: block; font-size: 14px; line-height: 1.4; color: var(--night-muted) }
+.cmpc .pick { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px 4px 6px; border-radius: 999px; background: var(--night); color: #fff; font-size: 13px; font-weight: 600 }
+.cmpc .pick svg { width: 20px; height: 20px; max-width: none; margin: 0 }
+.scale-note { font-size: 13px; color: var(--muted) }
+@supports not (aspect-ratio: 1 / 1) { .media { height: 0; padding-top: 133.34% } }
+
+/* Плавающая панель «Пара 1 2 3» на телефоне и планшете */
+.dock { position: fixed; left: 50%; bottom: calc(10px + env(safe-area-inset-bottom, 0px)); transform: translate(-50%, 160%); transition: transform .25s ease; display: flex; align-items: center; gap: 6px; padding: 6px 6px 6px 16px; border-radius: 999px; background: var(--night); color: #fff; box-shadow: 0 6px 24px rgba(0, 0, 0, .28); z-index: 5; font-size: 14px; white-space: nowrap }
+.dock.on { transform: translate(-50%, 0) }
+.dock a { min-width: 44px; height: 40px; display: inline-flex; align-items: center; justify-content: center; border-radius: 999px; background: var(--night-2); border: 1px solid var(--night-line); color: #fff; text-decoration: none; font-weight: 600 }
+.dock a[aria-current="true"] { background: #fff; color: var(--night); border-color: #fff }
+@media (min-width: 1100px) { .dock { display: none } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto } .dock { transition: none } }
+footer p + p { margin-top: 6px }
+
+/* Как заказать: исходная тёмная панель с линейными значками (стили из tanzanite), ниже поправки для узких экранов */
+.stages li { min-width: 0 } .stages b { overflow-wrap: anywhere }
+@media (max-width: 699px) { .stages { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px } .stages li { padding: 22px 8px 18px } .stages b { font-size: clamp(15px, 4.3vw, 22px) } }
+@media (min-width: 700px) { .stages { grid-template-columns: repeat(4, minmax(0, 1fr)) } .stages li { padding: 28px 10px 24px } .stages b { font-size: clamp(15px, 2.2vw, 22px) } }
+@media (max-width: 350px) { .panel { padding: 32px 10px } .stages li { padding: 20px 5px 16px } .tabs { gap: 6px; padding: 12px 10px 0 } .tph.duo span { font-size: 11px; padding: 1px 6px; left: 4px; bottom: 4px } .body { padding: 18px 16px 20px } .why { grid-template-columns: 42px minmax(0, 1fr); gap: 10px; padding: 14px 12px } .why svg { width: 42px; height: 42px } }
+</style>
 </head>
-<body id="top">
-<header class="mast"><a class="wordmark" href="#top" aria-label="UVI LUXE, к началу">UVI LUXE</a><nav aria-label="Разделы страницы"><a href="#stones">Камни</a><a href="#sketch">Эскиз</a><a href="#order">Заказ</a></nav></header>
-<main>
-<section class="hero">
-  <div class="hero-copy"><p class="kicker">Индивидуальный подбор</p>
-  <h1>Замбийские<br> изумруды</h1>
-  <p class="lead">Три пары изумрудов огранки «груша» для ваших серёг. Сравните оттенки, пропорции и игру камней на видео.</p>
-  <a class="cta" href="#stones">Рассмотреть камни</a>
-  <div class="facts"><div><b>9–10,2 мм</b><span>Высота камней</span></div><div><b>2,33–3,06 ct</b><span>Вес пары</span></div></div></div>
-  <figure class="cover"><img src="media/emerald-bows.webp" width="1600" height="1200" fetchpriority="high" alt="Визуализация серёг: золотые банты с подвесными изумрудами огранки «груша»"><figcaption>Визуализация по эскизу ателье</figcaption></figure>
-</section>
-<section class="stones-head band" id="stones">
+<body>
+
+<section class="hero band">
   <div class="in">
-    <span class="eyebrow">Подборка ателье</span>
-    <h2>Выберите свою пару</h2>
-    <p>Сравните силуэты в одном масштабе. Откройте пару, чтобы рассмотреть оба камня на видео.</p>
-    <div class="cmp"><a class="cmpc" href="#stone-1"><svg viewBox="0 0 270 174" role="img" aria-label="Пара № 1: карандашный рисунок двух груш, высота 10,2 и 10,2 мм, ширина 6,6 и 6,7 мм"><image href="media/pear1.jpg" x="44.2" y="13.6" width="79.2" height="122.4" preserveAspectRatio="none"/><image href="media/pear1.jpg" x="145.4" y="13.6" width="80.4" height="122.4" preserveAspectRatio="none"/><path class="dim" d="M83.8,13.6H25.2M83.8,136H25.2"/><path class="dim" d="M30.2,13.6V136.0"/><path class="ah" d="M30.2,13.6l-3,7h6zM30.2,136.0l-3,-7h6z"/><text transform="translate(23.2 74.8) rotate(-90)" text-anchor="middle">10,2 мм</text><path class="dim" d="M185.6,13.6H244.8M185.6,136H244.8"/><path class="dim" d="M239.8,13.6V136.0"/><path class="ah" d="M239.8,13.6l-3,7h6zM239.8,136.0l-3,-7h6z"/><text transform="translate(255.8 74.8) rotate(-90)" text-anchor="middle">10,2 мм</text><path class="dim" d="M44.2,106V155M123.4,106V155M145.4,106V155M225.8,106V155"/><path class="dim" d="M44.2,150H123.4"/><path class="ah" d="M44.2,150l7,-3v6zM123.4,150l-7,-3v6z"/><path class="dim" d="M145.4,150H225.8"/><path class="ah" d="M145.4,150l7,-3v6zM225.8,150l-7,-3v6z"/><text x="83.8" y="168" text-anchor="middle">6,6 мм</text><text x="185.6" y="168" text-anchor="middle">6,7 мм</text></svg><div class="crow"><b>№ 1 · 3,06 ct</b><strong>859 600 ₽</strong></div><span class="pick">За размер</span><small>светлее остальных, достаточно чистые</small><span class="go">Смотреть видео</span></a><a class="cmpc" href="#stone-2"><svg viewBox="0 0 270 174" role="img" aria-label="Пара № 2: карандашный рисунок двух груш, высота 9,8 и 9,8 мм, ширина 7 и 7 мм"><image href="media/pear2.jpg" x="40.0" y="18.4" width="84.0" height="117.6" preserveAspectRatio="none"/><image href="media/pear2.jpg" x="146.0" y="18.4" width="84.0" height="117.6" preserveAspectRatio="none"/><path class="dim" d="M82.0,18.4H21.0M82.0,136H21.0"/><path class="dim" d="M26.0,18.4V136.0"/><path class="ah" d="M26.0,18.4l-3,7h6zM26.0,136.0l-3,-7h6z"/><text transform="translate(19.0 77.2) rotate(-90)" text-anchor="middle">9,8 мм</text><path class="dim" d="M188.0,18.4H249.0M188.0,136H249.0"/><path class="dim" d="M244.0,18.4V136.0"/><path class="ah" d="M244.0,18.4l-3,7h6zM244.0,136.0l-3,-7h6z"/><text transform="translate(260.0 77.2) rotate(-90)" text-anchor="middle">9,8 мм</text><path class="dim" d="M40.0,106V155M124.0,106V155M146.0,106V155M230.0,106V155"/><path class="dim" d="M40.0,150H124.0"/><path class="ah" d="M40.0,150l7,-3v6zM124.0,150l-7,-3v6z"/><path class="dim" d="M146.0,150H230.0"/><path class="ah" d="M146.0,150l7,-3v6zM230.0,150l-7,-3v6z"/><text x="82.0" y="168" text-anchor="middle">7 мм</text><text x="188.0" y="168" text-anchor="middle">7 мм</text></svg><div class="crow"><b>№ 2 · 2,60 ct</b><strong>757 600 ₽</strong></div><span class="pick">За глубокий цвет</span><small>самый зелёный, больше вуалей</small><span class="go">Смотреть видео</span></a><a class="cmpc" href="#stone-3"><svg viewBox="0 0 270 174" role="img" aria-label="Пара № 3: карандашный рисунок двух груш, высота 9 и 9,1 мм, ширина 6,1 и 6,4 мм"><image href="media/pear3.jpg" x="49.0" y="28.0" width="73.2" height="108.0" preserveAspectRatio="none"/><image href="media/pear3.jpg" x="144.2" y="26.8" width="76.8" height="109.2" preserveAspectRatio="none"/><path class="dim" d="M85.6,28.0H30.0M85.6,136H30.0"/><path class="dim" d="M35.0,28.0V136.0"/><path class="ah" d="M35.0,28.0l-3,7h6zM35.0,136.0l-3,-7h6z"/><text transform="translate(28.0 82.0) rotate(-90)" text-anchor="middle">9 мм</text><path class="dim" d="M182.6,26.8H240.0M182.6,136H240.0"/><path class="dim" d="M235.0,26.8V136.0"/><path class="ah" d="M235.0,26.8l-3,7h6zM235.0,136.0l-3,-7h6z"/><text transform="translate(251.0 81.4) rotate(-90)" text-anchor="middle">9,1 мм</text><path class="dim" d="M49.0,106V155M122.2,106V155M144.2,106V155M221.0,106V155"/><path class="dim" d="M49.0,150H122.2"/><path class="ah" d="M49.0,150l7,-3v6zM122.2,150l-7,-3v6z"/><path class="dim" d="M144.2,150H221.0"/><path class="ah" d="M144.2,150l7,-3v6zM221.0,150l-7,-3v6z"/><text x="85.6" y="168" text-anchor="middle">6,1 мм</text><text x="182.6" y="168" text-anchor="middle">6,4 мм</text></svg><div class="crow"><b>№ 3 · 2,33 ct</b><strong>776 300 ₽</strong></div><span class="pick">За игру</span><small>хороший зелёный, достаточно чистые</small><span class="go">Смотреть видео</span></a></div>
-    <p class="cmp-note">Рисунок передаёт размер и пропорции камней. Настоящий цвет смотрите на видео.</p>
+    <figure><div class="photo"><img src="media/sketch.jpg" width="1500" height="1000" alt="Эскиз серёг с бантом и двумя изумрудами огранки «груша», с размерами"></div><figcaption>Эскиз серёг: под них мы и подбираем пару изумрудов</figcaption></figure>
+    <div class="hero-text">
+      <span class="eyebrow">Подбор камней для серёг</span>
+      <h1>Замбийские изумруды</h1>
+      <p class="lead">Мы подобрали <strong>три пары изумрудов огранки «груша»</strong> под ваши серьги. Каждую пару сняли на видео: <em class="hl">посмотрите, как камни выглядят на руке и на свету</em>.</p>
+      <div class="facts">
+        <div><b>3</b><span>пары на выбор</span></div>
+        <div><b>9–10,2 мм</b><span>высота груши</span></div>
+        <div><b>2,33–3,06 ct</b><span>вес пары</span></div>
+      </div>
+      <a class="btn-light" href="#stones">Смотреть камни</a>
+    </div>
   </div>
 </section>
-<section class="grid-band band">
-  <div class="in grid">
-    <article class="card" id="stone-1">
-      <div class="gallery"><div class="media"><div class="pane"><img class="still" src="media/lot1_1.jpg" alt="Изумруды, пара № 1: пара на руке" loading="lazy"><video data-src="media/lot1_1.mp4" poster="media/lot1_1.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 1: пара на руке"></video></div><div class="pane" hidden><img class="still" src="media/lot1_2.jpg" alt="Изумруды, пара № 1: камень 1" loading="lazy"><video data-src="media/lot1_2.mp4" poster="media/lot1_2.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 1: камень 1"></video></div><div class="pane" hidden><img class="still" src="media/lot1_3.jpg" alt="Изумруды, пара № 1: камень 2" loading="lazy"><video data-src="media/lot1_3.mp4" poster="media/lot1_3.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 1: камень 2"></video></div>
 
-      </div>
-      <div class="tabs" role="group" aria-label="Видео пары № 1"><button type="button" aria-pressed="true"><img src="media/lot1_1.jpg" alt="" loading="lazy">Пара на руке</button><button type="button" aria-pressed="false"><img src="media/lot1_2.jpg" alt="" loading="lazy">Камень 1</button><button type="button" aria-pressed="false"><img src="media/lot1_3.jpg" alt="" loading="lazy">Камень 2</button></div>
-      </div><div class="body"><p class="kicker">Пара № 1</p>
-        <div><h3>Самая крупная и светлая пара</h3><p class="desc">Достаточно чистые камни. Они светлее остальных, но оттенок остаётся хорошим зелёным.</p></div>
-        <div class="meters"><div class="meter"><span>Насыщенность цвета</span><em>светлее остальных</em><div class="bar"><i class="on"></i><i class=""></i><i class=""></i></div></div><div class="meter"><span>Чистота</span><em>достаточно чистые</em><div class="bar"><i class="on"></i><i class="on"></i><i class="half"></i></div></div></div>
-        <div class="pos"><dl><div><dt>Вес пары</dt><dd>3,06 ct</dd></div><div><dt>Камень 1</dt><dd>10,2 × 6,6 × 3,8 мм</dd></div><div><dt>Камень 2</dt><dd>10,2 × 6,7 × 3,6 мм</dd></div><div><dt>Огранка</dt><dd>груша</dd></div><div><dt>Происхождение</dt><dd>Замбия</dd></div></dl></div>
-        <div class="offer">
-          <div class="why"><p><small>Эту пару выбирают</small><b>За размер</b><span>Самые крупные камни из трёх пар: 10,2 мм в высоту.</span></p></div>
-          <div class="pricebox">
-            <span>Цена за пару</span>
-            <div><strong>859 600 ₽</strong></div>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="card" id="stone-2">
-      <div class="gallery"><div class="media"><div class="pane"><img class="still" src="media/lot2_1.jpg" alt="Изумруды, пара № 2: пара на руке" loading="lazy"><video data-src="media/lot2_1.mp4" poster="media/lot2_1.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 2: пара на руке"></video></div><div class="pane" hidden><img class="still" src="media/lot2_2.jpg" alt="Изумруды, пара № 2: камень 1" loading="lazy"><video data-src="media/lot2_2.mp4" poster="media/lot2_2.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 2: камень 1"></video></div><div class="pane" hidden><img class="still" src="media/lot2_3.jpg" alt="Изумруды, пара № 2: камень 2" loading="lazy"><video data-src="media/lot2_3.mp4" poster="media/lot2_3.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 2: камень 2"></video></div>
-
-      </div>
-      <div class="tabs" role="group" aria-label="Видео пары № 2"><button type="button" aria-pressed="true"><img src="media/lot2_1.jpg" alt="" loading="lazy">Пара на руке</button><button type="button" aria-pressed="false"><img src="media/lot2_2.jpg" alt="" loading="lazy">Камень 1</button><button type="button" aria-pressed="false"><img src="media/lot2_3.jpg" alt="" loading="lazy">Камень 2</button></div>
-      </div><div class="body"><p class="kicker">Пара № 2</p>
-        <div><h3>Самый насыщенный зелёный</h3><p class="desc">Самый зелёный цвет в подборке. Внутри больше природных «вуалей», поэтому прозрачность ниже, чем у двух других пар.</p></div>
-        <div class="meters"><div class="meter"><span>Насыщенность цвета</span><em>самый зелёный</em><div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i></div></div><div class="meter"><span>Чистота</span><em>больше вуалей</em><div class="bar"><i class="on"></i><i class="on"></i><i class=""></i></div></div></div>
-        <div class="pos"><dl><div><dt>Вес пары</dt><dd>2,60 ct</dd></div><div><dt>Камень 1</dt><dd>9,8 × 7 × 3,4 мм</dd></div><div><dt>Камень 2</dt><dd>9,8 × 7 × 3,3 мм</dd></div><div><dt>Огранка</dt><dd>груша</dd></div><div><dt>Происхождение</dt><dd>Замбия</dd></div></dl></div>
-        <div class="offer">
-          <div class="why"><p><small>Эту пару выбирают</small><b>За глубокий цвет</b><span>Самый насыщенный зелёный из трёх пар.</span></p></div>
-          <div class="pricebox">
-            <span>Цена за пару</span>
-            <div><strong>757 600 ₽</strong></div>
-          </div>
-        </div>
-      </div>
-    </article>
-    <article class="card" id="stone-3">
-      <div class="gallery"><div class="media"><div class="pane"><img class="still" src="media/lot3_1.jpg" alt="Изумруды, пара № 3: пара на руке" loading="lazy"><video data-src="media/lot3_1.mp4" poster="media/lot3_1.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 3: пара на руке"></video></div><div class="pane" hidden><img class="still" src="media/lot3_2.jpg" alt="Изумруды, пара № 3: камень 1" loading="lazy"><video data-src="media/lot3_2.mp4" poster="media/lot3_2.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 3: камень 1"></video></div><div class="pane" hidden><img class="still" src="media/lot3_3.jpg" alt="Изумруды, пара № 3: камень 2" loading="lazy"><video data-src="media/lot3_3.mp4" poster="media/lot3_3.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 3: камень 2"></video></div>
-
-      </div>
-      <div class="tabs" role="group" aria-label="Видео пары № 3"><button type="button" aria-pressed="true"><img src="media/lot3_1.jpg" alt="" loading="lazy">Пара на руке</button><button type="button" aria-pressed="false"><img src="media/lot3_2.jpg" alt="" loading="lazy">Камень 1</button><button type="button" aria-pressed="false"><img src="media/lot3_3.jpg" alt="" loading="lazy">Камень 2</button></div>
-      </div><div class="body"><p class="kicker">Пара № 3</p>
-        <div><h3>Хороший зелёный и чистота</h3><p class="desc">И цвет хороший зелёный, и камни достаточно чистые.</p></div>
-        <div class="meters"><div class="meter"><span>Насыщенность цвета</span><em>хороший зелёный</em><div class="bar"><i class="on"></i><i class="on"></i><i class=""></i></div></div><div class="meter"><span>Чистота</span><em>достаточно чистые</em><div class="bar"><i class="on"></i><i class="on"></i><i class="half"></i></div></div></div>
-        <div class="pos"><dl><div><dt>Вес пары</dt><dd>2,33 ct</dd></div><div><dt>Камень 1</dt><dd>9 × 6,1 × 3,5 мм</dd></div><div><dt>Камень 2</dt><dd>9,1 × 6,4 × 4,2 мм</dd></div><div><dt>Огранка</dt><dd>груша</dd></div><div><dt>Происхождение</dt><dd>Замбия</dd></div></dl></div>
-        <div class="offer">
-          <div class="why"><p><small>Эту пару выбирают</small><b>За игру</b><span>Хороший баланс цвета и игры: камни и зелёные, и чистые.</span></p></div>
-          <div class="pricebox">
-            <span>Цена за пару</span>
-            <div><strong>776 300 ₽</strong></div>
-          </div>
-        </div>
-      </div>
-    </article>
-  </div>
-  <p class="in scale-note" style="padding-top: 16px">Шкалы цвета и чистоты сравнивают эти три пары между собой.</p>
-</section>
-<section id="sketch" class="sketch band"><div class="in spread"><div><p class="kicker">Дизайн ателье</p><h2>Серьги с бантом</h2><p>Пара грушевидных изумрудов станет подвесками. На эскизе видны пропорции банта, длина серьги и профиль замка.</p></div><a href="media/sketch.jpg" aria-label="Открыть эскиз с размерами"><img src="media/sketch.jpg" loading="lazy" width="1500" height="1000" alt="Исходный эскиз серёг с размерами в миллиметрах"><span>Открыть эскиз с размерами</span></a></div></section>
 <section class="brief band">
   <div class="in">
     <div><span class="eyebrow">Коротко о камне</span><h2>Чем известен изумруд из Замбии</h2></div>
@@ -107,17 +327,88 @@
     </div>
   </div>
 </section>
+
+<section class="stones-head band" id="stones">
+  <div class="in">
+    <span class="eyebrow">Предложение ювелирного ателье</span>
+    <h2>Три пары на выбор</h2>
+    <p>Все камни нарисованы в одном масштабе. Нажмите на пару, чтобы перейти к видео.</p>
+    <div class="cmp"><a class="cmpc" href="#stone-1"><svg viewBox="0 0 270 174" role="img" aria-label="Пара № 1: карандашный рисунок двух груш, высота 10,2 и 10,2 мм, ширина 6,6 и 6,7 мм"><image href="media/pear1.jpg" x="44.2" y="13.6" width="79.2" height="122.4" preserveAspectRatio="none"/><image href="media/pear1.jpg" x="145.4" y="13.6" width="80.4" height="122.4" preserveAspectRatio="none"/><path class="dim" d="M83.8,13.6H25.2M83.8,136H25.2"/><path class="dim" d="M30.2,13.6V136.0"/><path class="ah" d="M30.2,13.6l-3,7h6zM30.2,136.0l-3,-7h6z"/><text transform="translate(23.2 74.8) rotate(-90)" text-anchor="middle">10,2 мм</text><path class="dim" d="M185.6,13.6H244.8M185.6,136H244.8"/><path class="dim" d="M239.8,13.6V136.0"/><path class="ah" d="M239.8,13.6l-3,7h6zM239.8,136.0l-3,-7h6z"/><text transform="translate(255.8 74.8) rotate(-90)" text-anchor="middle">10,2 мм</text><path class="dim" d="M44.2,106V155M123.4,106V155M145.4,106V155M225.8,106V155"/><path class="dim" d="M44.2,150H123.4"/><path class="ah" d="M44.2,150l7,-3v6zM123.4,150l-7,-3v6z"/><path class="dim" d="M145.4,150H225.8"/><path class="ah" d="M145.4,150l7,-3v6zM225.8,150l-7,-3v6z"/><text x="83.8" y="168" text-anchor="middle">6,6 мм</text><text x="185.6" y="168" text-anchor="middle">6,7 мм</text></svg><div class="crow"><b>№ 1 · 3,06 ct</b><strong>859 600 ₽</strong></div><span class="pick"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="#7fdcae" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M24 5C30 15 37 22 37 31a13 13 0 0 1-26 0C11 22 18 15 24 5Z" transform="translate(6 0)"/><path fill="none" stroke="#7fdcae" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M7 6v37M3.5 10.5 7 6l3.5 4.5M3.5 38.5 7 43l3.5-4.5"/></svg>За размер</span><small>светлее остальных, достаточно чистые</small><span class="go">Смотреть видео ↓</span></a><a class="cmpc" href="#stone-2"><svg viewBox="0 0 270 174" role="img" aria-label="Пара № 2: карандашный рисунок двух груш, высота 9,8 и 9,8 мм, ширина 7 и 7 мм"><image href="media/pear2.jpg" x="40.0" y="18.4" width="84.0" height="117.6" preserveAspectRatio="none"/><image href="media/pear2.jpg" x="146.0" y="18.4" width="84.0" height="117.6" preserveAspectRatio="none"/><path class="dim" d="M82.0,18.4H21.0M82.0,136H21.0"/><path class="dim" d="M26.0,18.4V136.0"/><path class="ah" d="M26.0,18.4l-3,7h6zM26.0,136.0l-3,-7h6z"/><text transform="translate(19.0 77.2) rotate(-90)" text-anchor="middle">9,8 мм</text><path class="dim" d="M188.0,18.4H249.0M188.0,136H249.0"/><path class="dim" d="M244.0,18.4V136.0"/><path class="ah" d="M244.0,18.4l-3,7h6zM244.0,136.0l-3,-7h6z"/><text transform="translate(260.0 77.2) rotate(-90)" text-anchor="middle">9,8 мм</text><path class="dim" d="M40.0,106V155M124.0,106V155M146.0,106V155M230.0,106V155"/><path class="dim" d="M40.0,150H124.0"/><path class="ah" d="M40.0,150l7,-3v6zM124.0,150l-7,-3v6z"/><path class="dim" d="M146.0,150H230.0"/><path class="ah" d="M146.0,150l7,-3v6zM230.0,150l-7,-3v6z"/><text x="82.0" y="168" text-anchor="middle">7 мм</text><text x="188.0" y="168" text-anchor="middle">7 мм</text></svg><div class="crow"><b>№ 2 · 2,60 ct</b><strong>757 600 ₽</strong></div><span class="pick"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5C30 15 37 22 37 31a13 13 0 0 1-26 0C11 22 18 15 24 5Z" fill="#12a06b" stroke="#7fdcae" stroke-width="1.7" stroke-linejoin="round"/><path d="M24 12c-4 6-8 11-8.6 16.5" fill="none" stroke="#b9f3d6" stroke-width="1.7" stroke-linecap="round" opacity=".75"/></svg>За глубокий цвет</span><small>самый зелёный, больше вуалей</small><span class="go">Смотреть видео ↓</span></a><a class="cmpc" href="#stone-3"><svg viewBox="0 0 270 174" role="img" aria-label="Пара № 3: карандашный рисунок двух груш, высота 9 и 9,1 мм, ширина 6,1 и 6,4 мм"><image href="media/pear3.jpg" x="49.0" y="28.0" width="73.2" height="108.0" preserveAspectRatio="none"/><image href="media/pear3.jpg" x="144.2" y="26.8" width="76.8" height="109.2" preserveAspectRatio="none"/><path class="dim" d="M85.6,28.0H30.0M85.6,136H30.0"/><path class="dim" d="M35.0,28.0V136.0"/><path class="ah" d="M35.0,28.0l-3,7h6zM35.0,136.0l-3,-7h6z"/><text transform="translate(28.0 82.0) rotate(-90)" text-anchor="middle">9 мм</text><path class="dim" d="M182.6,26.8H240.0M182.6,136H240.0"/><path class="dim" d="M235.0,26.8V136.0"/><path class="ah" d="M235.0,26.8l-3,7h6zM235.0,136.0l-3,-7h6z"/><text transform="translate(251.0 81.4) rotate(-90)" text-anchor="middle">9,1 мм</text><path class="dim" d="M49.0,106V155M122.2,106V155M144.2,106V155M221.0,106V155"/><path class="dim" d="M49.0,150H122.2"/><path class="ah" d="M49.0,150l7,-3v6zM122.2,150l-7,-3v6z"/><path class="dim" d="M144.2,150H221.0"/><path class="ah" d="M144.2,150l7,-3v6zM221.0,150l-7,-3v6z"/><text x="85.6" y="168" text-anchor="middle">6,1 мм</text><text x="182.6" y="168" text-anchor="middle">6,4 мм</text></svg><div class="crow"><b>№ 3 · 2,33 ct</b><strong>776 300 ₽</strong></div><span class="pick"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="#7fdcae" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M24 5C30 15 37 22 37 31a13 13 0 0 1-26 0C11 22 18 15 24 5Z" transform="translate(-4 1)"/><path fill="none" stroke="#7fdcae" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M20 17.5l-7 12 7 9 7-9z" opacity=".55"/><path fill="#7fdcae" d="M0-6.5C.6-2 2-.6 6.5 0 2 .6.6 2 0 6.5-.6 2-2 .6-6.5 0-2-.6-.6-2 0-6.5Z" transform="translate(39 11)"/><path fill="#7fdcae" d="M0-6.5C.6-2 2-.6 6.5 0 2 .6.6 2 0 6.5-.6 2-2 .6-6.5 0-2-.6-.6-2 0-6.5Z" transform="translate(43 26) scale(.5)"/></svg>За игру</span><small>хороший зелёный, достаточно чистые</small><span class="go">Смотреть видео ↓</span></a></div>
+    <p class="cmp-note">Рисунок передаёт размер и пропорции камней. Настоящий цвет смотрите на видео.</p>
+  </div>
+</section>
+
+<section class="grid-band band">
+  <div class="in grid">
+    <article class="card" id="stone-1">
+      <div class="media"><div class="pane"><img class="still" src="media/lot1_1.jpg" alt="Изумруды, пара № 1: пара на руке" loading="lazy"><video data-src="media/lot1_1.mp4" poster="media/lot1_1.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 1: пара на руке"></video></div><div class="pane" hidden><img class="still" src="media/lot1_2.jpg" alt="Изумруды, пара № 1: камень 1" loading="lazy"><video data-src="media/lot1_2.mp4" poster="media/lot1_2.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 1: камень 1"></video></div><div class="pane" hidden><img class="still" src="media/lot1_3.jpg" alt="Изумруды, пара № 1: камень 2" loading="lazy"><video data-src="media/lot1_3.mp4" poster="media/lot1_3.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 1: камень 2"></video></div>
+        <span class="num">№ 1</span>
+      </div>
+      <div class="tabs" role="group" aria-label="Видео пары № 1"><button type="button" aria-pressed="true"><img src="media/lot1_1.jpg" alt="" loading="lazy">Пара на руке</button><button type="button" aria-pressed="false"><img src="media/lot1_2.jpg" alt="" loading="lazy">Камень 1</button><button type="button" aria-pressed="false"><img src="media/lot1_3.jpg" alt="" loading="lazy">Камень 2</button></div>
+      <div class="body">
+        <div><h3>Самая крупная и светлая пара</h3><p class="desc">Достаточно чистые камни. Они светлее остальных, но оттенок остаётся хорошим зелёным.</p></div>
+        <div class="meters"><div class="meter"><span>Насыщенность цвета</span><em>светлее остальных</em><div class="bar"><i class="on"></i><i class=""></i><i class=""></i></div></div><div class="meter"><span>Чистота</span><em>достаточно чистые</em><div class="bar"><i class="on"></i><i class="on"></i><i class="half"></i></div></div></div>
+        <div class="pos"><dl><div><dt>Вес пары</dt><dd>3,06 ct</dd></div><div><dt>Камень 1</dt><dd>10,2 × 6,6 × 3,8 мм</dd></div><div><dt>Камень 2</dt><dd>10,2 × 6,7 × 3,6 мм</dd></div><div><dt>Огранка</dt><dd>груша</dd></div><div><dt>Происхождение</dt><dd>Замбия</dd></div></dl></div>
+        <div class="offer">
+          <div class="why"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="#7fdcae" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M24 5C30 15 37 22 37 31a13 13 0 0 1-26 0C11 22 18 15 24 5Z" transform="translate(6 0)"/><path fill="none" stroke="#7fdcae" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M7 6v37M3.5 10.5 7 6l3.5 4.5M3.5 38.5 7 43l3.5-4.5"/></svg><p><small>Эту пару выбирают</small><b>За размер</b><span>Самые крупные камни из трёх пар: 10,2 мм в высоту.</span></p></div>
+          <div class="pricebox">
+            <span>Цена за пару</span>
+            <div><strong>859 600 ₽</strong></div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="stone-2">
+      <div class="media"><div class="pane"><img class="still" src="media/lot2_1.jpg" alt="Изумруды, пара № 2: пара на руке" loading="lazy"><video data-src="media/lot2_1.mp4" poster="media/lot2_1.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 2: пара на руке"></video></div><div class="pane" hidden><img class="still" src="media/lot2_2.jpg" alt="Изумруды, пара № 2: камень 1" loading="lazy"><video data-src="media/lot2_2.mp4" poster="media/lot2_2.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 2: камень 1"></video></div><div class="pane" hidden><img class="still" src="media/lot2_3.jpg" alt="Изумруды, пара № 2: камень 2" loading="lazy"><video data-src="media/lot2_3.mp4" poster="media/lot2_3.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 2: камень 2"></video></div>
+        <span class="num">№ 2</span>
+      </div>
+      <div class="tabs" role="group" aria-label="Видео пары № 2"><button type="button" aria-pressed="true"><img src="media/lot2_1.jpg" alt="" loading="lazy">Пара на руке</button><button type="button" aria-pressed="false"><img src="media/lot2_2.jpg" alt="" loading="lazy">Камень 1</button><button type="button" aria-pressed="false"><img src="media/lot2_3.jpg" alt="" loading="lazy">Камень 2</button></div>
+      <div class="body">
+        <div><h3>Самый насыщенный зелёный</h3><p class="desc">Самый зелёный цвет в подборке. Внутри больше природных «вуалей», поэтому прозрачность ниже, чем у двух других пар.</p></div>
+        <div class="meters"><div class="meter"><span>Насыщенность цвета</span><em>самый зелёный</em><div class="bar"><i class="on"></i><i class="on"></i><i class="on"></i></div></div><div class="meter"><span>Чистота</span><em>больше вуалей</em><div class="bar"><i class="on"></i><i class="on"></i><i class=""></i></div></div></div>
+        <div class="pos"><dl><div><dt>Вес пары</dt><dd>2,60 ct</dd></div><div><dt>Камень 1</dt><dd>9,8 × 7 × 3,4 мм</dd></div><div><dt>Камень 2</dt><dd>9,8 × 7 × 3,3 мм</dd></div><div><dt>Огранка</dt><dd>груша</dd></div><div><dt>Происхождение</dt><dd>Замбия</dd></div></dl></div>
+        <div class="offer">
+          <div class="why"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5C30 15 37 22 37 31a13 13 0 0 1-26 0C11 22 18 15 24 5Z" fill="#12a06b" stroke="#7fdcae" stroke-width="1.7" stroke-linejoin="round"/><path d="M24 12c-4 6-8 11-8.6 16.5" fill="none" stroke="#b9f3d6" stroke-width="1.7" stroke-linecap="round" opacity=".75"/></svg><p><small>Эту пару выбирают</small><b>За глубокий цвет</b><span>Самый насыщенный зелёный из трёх пар.</span></p></div>
+          <div class="pricebox">
+            <span>Цена за пару</span>
+            <div><strong>757 600 ₽</strong></div>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="card" id="stone-3">
+      <div class="media"><div class="pane"><img class="still" src="media/lot3_1.jpg" alt="Изумруды, пара № 3: пара на руке" loading="lazy"><video data-src="media/lot3_1.mp4" poster="media/lot3_1.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 3: пара на руке"></video></div><div class="pane" hidden><img class="still" src="media/lot3_2.jpg" alt="Изумруды, пара № 3: камень 1" loading="lazy"><video data-src="media/lot3_2.mp4" poster="media/lot3_2.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 3: камень 1"></video></div><div class="pane" hidden><img class="still" src="media/lot3_3.jpg" alt="Изумруды, пара № 3: камень 2" loading="lazy"><video data-src="media/lot3_3.mp4" poster="media/lot3_3.jpg" controls muted playsinline webkit-playsinline loop preload="none" aria-label="Видео, пара № 3: камень 2"></video></div>
+        <span class="num">№ 3</span>
+      </div>
+      <div class="tabs" role="group" aria-label="Видео пары № 3"><button type="button" aria-pressed="true"><img src="media/lot3_1.jpg" alt="" loading="lazy">Пара на руке</button><button type="button" aria-pressed="false"><img src="media/lot3_2.jpg" alt="" loading="lazy">Камень 1</button><button type="button" aria-pressed="false"><img src="media/lot3_3.jpg" alt="" loading="lazy">Камень 2</button></div>
+      <div class="body">
+        <div><h3>Хороший зелёный и чистота</h3><p class="desc">И цвет хороший зелёный, и камни достаточно чистые.</p></div>
+        <div class="meters"><div class="meter"><span>Насыщенность цвета</span><em>хороший зелёный</em><div class="bar"><i class="on"></i><i class="on"></i><i class=""></i></div></div><div class="meter"><span>Чистота</span><em>достаточно чистые</em><div class="bar"><i class="on"></i><i class="on"></i><i class="half"></i></div></div></div>
+        <div class="pos"><dl><div><dt>Вес пары</dt><dd>2,33 ct</dd></div><div><dt>Камень 1</dt><dd>9 × 6,1 × 3,5 мм</dd></div><div><dt>Камень 2</dt><dd>9,1 × 6,4 × 4,2 мм</dd></div><div><dt>Огранка</dt><dd>груша</dd></div><div><dt>Происхождение</dt><dd>Замбия</dd></div></dl></div>
+        <div class="offer">
+          <div class="why"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="none" stroke="#7fdcae" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M24 5C30 15 37 22 37 31a13 13 0 0 1-26 0C11 22 18 15 24 5Z" transform="translate(-4 1)"/><path fill="none" stroke="#7fdcae" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M20 17.5l-7 12 7 9 7-9z" opacity=".55"/><path fill="#7fdcae" d="M0-6.5C.6-2 2-.6 6.5 0 2 .6.6 2 0 6.5-.6 2-2 .6-6.5 0-2-.6-.6-2 0-6.5Z" transform="translate(39 11)"/><path fill="#7fdcae" d="M0-6.5C.6-2 2-.6 6.5 0 2 .6.6 2 0 6.5-.6 2-2 .6-6.5 0-2-.6-.6-2 0-6.5Z" transform="translate(43 26) scale(.5)"/></svg><p><small>Эту пару выбирают</small><b>За игру</b><span>Хороший баланс цвета и игры: камни и зелёные, и чистые.</span></p></div>
+          <div class="pricebox">
+            <span>Цена за пару</span>
+            <div><strong>776 300 ₽</strong></div>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+  <p class="in scale-note" style="padding-top: 16px">Шкалы цвета и чистоты сравнивают эти три пары между собой.</p>
+</section>
+
 <section class="order band" id="order">
   <div class="in panel">
     <div><span class="eyebrow">Как заказать</span><h2>От выбора камней до готовых серёг</h2></div>
-    <ol class="stages"><li><small>Этап 1</small><b>Бронь камня</b></li><li><small>Этап 2</small><b>Эскиз</b></li><li><small>Этап 3</small><b>Изготовление</b></li><li><small>Этап 4</small><b>Получение</b></li></ol>
+    <ol class="stages"><li><svg width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="#9fe3c0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 22 22 12h20l8 10-18 26Z" fill="#1f4a39"/><path d="M14 22h36M22 12l6 10 4-10 4 10 6-10M28 22l4 26 4-26"/><circle cx="48" cy="48" r="9" fill="#0d1f18"/><path d="m44 48 3 3 5-6"/></svg><small>Этап 1</small><b>Бронь камня</b></li><li><svg width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="#9fe3c0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="10" width="32" height="42" rx="3" fill="#1f4a39"/><circle cx="28" cy="28" r="7"/><path d="M24 22l4-5 4 5"/><path d="M19 44h12"/><path d="m40 50 12-24 4 2-12 24-5 2Z" fill="#0d1f18"/></svg><small>Этап 2</small><b>Эскиз</b></li><li><svg width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="#9fe3c0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="32" cy="42" rx="16" ry="12"/><ellipse cx="32" cy="42" rx="11" ry="7.5"/><path d="M24 30l4-10h8l4 10-8 6Z" fill="#1f4a39"/><path d="M24 30h16M28 20l4 10 4-10"/><path d="M48 12l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z" fill="#9fe3c0" stroke="none"/></svg><small>Этап 3</small><b>Изготовление</b></li><li><svg width="72" height="72" viewBox="0 0 64 64" fill="none" stroke="#9fe3c0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="28" width="40" height="24" rx="2" fill="#1f4a39"/><rect x="9" y="20" width="46" height="9" rx="2" fill="#0d1f18"/><path d="M32 20v32"/><path d="M32 20c-4-8-14-8-12-2 1 3 8 2 12 2Zm0 0c4-8 14-8 12-2-1 3-8 2-12 2Z"/></svg><small>Этап 4</small><b>Получение</b></li></ol>
     <div class="manager">
       <b>Для заказа пишите своему личному менеджеру</b>
       <span>Цены указаны в рублях за пару камней, без стоимости изготовления серёг.</span>
     </div>
   </div>
 </section>
-</main>
+
 <footer class="band"><div class="in">
   <p>Видео камней: ателье. Цвет камня на экране может отличаться от реального. Сведения о месторождении: GIA, Gemfields.</p>
   <p>Фото: рудник «Кагем» и кристалл «Имбу» — courtesy of Gemfields; включения под микроскопом — Muzoemeraldcolombia, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a> (Wikimedia Commons, фото обрезано).</p>
